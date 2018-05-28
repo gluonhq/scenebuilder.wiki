@@ -44,7 +44,7 @@ Oracle [provided][5] binaries, up until Scene Builder v 2.0, including only Java
 
 It includes the latest changes in JavaFX, and also recent improvements and bug fixes.
 
-This is official repository of the Scene Builder open source project, where issues and feature requests can be created [here][8] and pull requests [here][9].
+This is the official repository of the Scene Builder open source project, where issues and feature requests can be created [here][8] and pull requests [here][9].
 
 <h3>Tutorials</h3>
 
