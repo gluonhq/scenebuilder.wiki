@@ -111,18 +111,16 @@ Or the file can be opened with Scene Builder directly from the IDE:
 
 If Scene Builder is properly installed and its path added to the IDE (see Remarks below), it will open the file:
 
-[![FXML edited with Scene Builder][4]][4]
+[[images/sb1.png]]
 
 Changes can be made by dragging new containers or new controls from the left panes, and properties and layout values can be changed on the right panes. 
 
 Note that one of the id tag that allows injecting the FXML into the Java code is `fx:id`. It can be set in the `Code` pane:
 
-[![Setting fx:id][5]][5]
+[[images/sb2.png]]
 
 After applying changes, save the file (Scene Builder -> File -> Save). If changes are made editing the file from the IDE, when saving the file, those will be updated on Scene Builder.
 
 [1]: http://i.stack.imgur.com/CR4Ow.png
 [2]: http://i.stack.imgur.com/Qx2it.png
 [3]: http://i.stack.imgur.com/3aZTB.png
-[4]: http://i.stack.imgur.com/gajAM.png
-[5]: http://i.stack.imgur.com/B9tmM.png
