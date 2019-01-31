@@ -12,6 +12,7 @@
 - [#205](https://github.com/gluonhq/scenebuilder/issues/205) - All SceneBuilder javadoc points to openjfx.io
 - [Move SelectionBar css file](https://github.com/gluonhq/scenebuilder/pull/214)
 - [Replace wildcard imports with individual class imports](https://github.com/gluonhq/scenebuilder/pull/217)
+- [Replace AppBar with BottomNavigation in View template](https://github.com/gluonhq/scenebuilder/pull/212)
 
 ### New Features
 
