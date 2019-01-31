@@ -13,6 +13,7 @@
 - [Move SelectionBar css file](https://github.com/gluonhq/scenebuilder/pull/214)
 - [Replace wildcard imports with individual class imports](https://github.com/gluonhq/scenebuilder/pull/217)
 - [Replace AppBar with BottomNavigation in View template](https://github.com/gluonhq/scenebuilder/pull/212)
+- [Store Color as an object instead of its web string representation](https://github.com/gluonhq/scenebuilder/pull/209)
 
 ### New Features
 
