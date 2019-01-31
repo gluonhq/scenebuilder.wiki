@@ -4,12 +4,15 @@
 
 - [#186](https://github.com/gluonhq/scenebuilder/issues/186) - Fix i18n feature
 - [#174](https://github.com/gluonhq/scenebuilder/issues/174) - Fix for DialogPane "Button Types" don't support ButtonType.OK
+- [#145](https://github.com/gluonhq/scenebuilder/issues/145) [#173](https://github.com/gluonhq/scenebuilder/issues/173) - Fix Menu Bar interaction on Linux for SB 8
 
 ### Changes
 
+- [Integration with Java 11](https://github.com/gluonhq/scenebuilder/pull/199)
 - [#205](https://github.com/gluonhq/scenebuilder/issues/205) - All SceneBuilder javadoc points to openjfx.io
 - [Move SelectionBar css file](https://github.com/gluonhq/scenebuilder/pull/214)
 - [Replace wildcard imports with individual class imports](https://github.com/gluonhq/scenebuilder/pull/217)
+
 ### New Features
 
 - [#172](https://github.com/gluonhq/scenebuilder/issues/172) - Add support for Stage and Scene as FXML file root
