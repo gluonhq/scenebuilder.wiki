@@ -1,25 +1,27 @@
-## [8.5.1-SNAPSHOT] - TBD
-
-### Bug Fixes
-
-- [#186](https://github.com/gluonhq/scenebuilder/issues/186) - Fix i18n feature
-- [#174](https://github.com/gluonhq/scenebuilder/issues/174) - Fix for DialogPane "Button Types" don't support ButtonType.OK
-- [#145](https://github.com/gluonhq/scenebuilder/issues/145) [#173](https://github.com/gluonhq/scenebuilder/issues/173) - Fix Menu Bar interaction on Linux for SB 8
+## [12.0.0 - SNAPSHPOT] - TBD
 
 ### Changes
 
-- [Integration with Java 11](https://github.com/gluonhq/scenebuilder/pull/199)
 - [#205](https://github.com/gluonhq/scenebuilder/issues/205) - All SceneBuilder javadoc points to openjfx.io
 - [Move SelectionBar css file](https://github.com/gluonhq/scenebuilder/pull/214)
 - [Replace wildcard imports with individual class imports](https://github.com/gluonhq/scenebuilder/pull/217)
 - [Replace AppBar with BottomNavigation in View template](https://github.com/gluonhq/scenebuilder/pull/212)
 - [Store Color as an object instead of its web string representation](https://github.com/gluonhq/scenebuilder/pull/209)
 
+## 11.0.0 - November 26, 2018
+
+### Bug Fixes
+
+- [#186](https://github.com/gluonhq/scenebuilder/issues/186) - Fix i18n feature
+- [#174](https://github.com/gluonhq/scenebuilder/issues/174) - Fix for DialogPane "Button Types" don't support ButtonType.OK
+
+### Changes
+
+- [Integration with Java 11](https://github.com/gluonhq/scenebuilder/pull/199)
+
 ### New Features
 
 - [#172](https://github.com/gluonhq/scenebuilder/issues/172) - Add support for Stage and Scene as FXML file root
-- [#171](https://github.com/gluonhq/scenebuilder/issues/171) - Add an option to disable accordion menu animation
- 
 
 ## 8.5.0 - May 28, 2018
 
