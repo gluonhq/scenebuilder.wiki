@@ -8,6 +8,10 @@
 - [Replace AppBar with BottomNavigation in View template](https://github.com/gluonhq/scenebuilder/pull/212)
 - [Store Color as an object instead of its web string representation](https://github.com/gluonhq/scenebuilder/pull/209)
 
+### New Features
+
+- [#171](https://github.com/gluonhq/scenebuilder/issues/171) - Add support to disable accordion animation
+
 ## 11.0.0 - November 26, 2018
 
 ### Bug Fixes
