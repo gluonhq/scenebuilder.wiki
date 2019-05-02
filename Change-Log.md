@@ -1,4 +1,4 @@
-## [12.0.0 - SNAPSHPOT] - TBD
+## [12.0.0 - SNAPSHOT] - TBD
 
 ### Changes
 
