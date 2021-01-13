@@ -1,16 +1,22 @@
-## [12.0.0 - SNAPSHOT] - TBD
+## 15.0.0 - January 8, 2021
 
 ### Changes
 
+- [#157](https://github.com/gluonhq/scenebuilder/pull/227) - Move InfoPanelController to kit module 
+- [#207](https://github.com/gluonhq/scenebuilder/issues/207) - Refresh the scene graph every time fxomDocument changes
+- [Use JavaFX gradle plugin to build Scene Builder](https://github.com/gluonhq/scenebuilder/pull/223)
 - [#205](https://github.com/gluonhq/scenebuilder/issues/205) - All SceneBuilder javadoc points to openjfx.io
 - [Move SelectionBar css file](https://github.com/gluonhq/scenebuilder/pull/214)
 - [Replace wildcard imports with individual class imports](https://github.com/gluonhq/scenebuilder/pull/217)
 - [Replace AppBar with BottomNavigation in View template](https://github.com/gluonhq/scenebuilder/pull/212)
-- [Store Color as an object instead of its web string representation](https://github.com/gluonhq/scenebuilder/pull/209)
 
 ### New Features
 
+- [Store Color as an object instead of its web string representation](https://github.com/gluonhq/scenebuilder/pull/209)
+- [Wildcard import enable/disable option in preferences](https://github.com/gluonhq/scenebuilder/pull/210)
 - [#171](https://github.com/gluonhq/scenebuilder/issues/171) - Add support to disable accordion animation
+- [UserLibrary: Add folder to Library Manager](https://github.com/gluonhq/scenebuilder/pull/228)
+- [Scan test resources for Controller class](https://github.com/gluonhq/scenebuilder/pull/177)
 
 ## 11.0.0 - November 26, 2018
 
