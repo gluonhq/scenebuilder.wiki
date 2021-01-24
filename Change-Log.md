@@ -6,6 +6,14 @@
 
 ### New Features
 
+
+## 15.0.1 - January 24, 2021
+
+### Bug fixes
+
+- [#316](https://github.com/gluonhq/scenebuilder/pull/317) - Fix Scene Builder 15 start on Windows
+
+
 ## 15.0.0 - January 8, 2021
 
 ### Changes
